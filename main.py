@@ -44,3 +44,11 @@ def book_ticket(booking: Booking):
 @app.get("/bookings")
 def get_bookings():
     return bookings
+
+from fastapi import FastAPI
+
+app = FastAPI()
+
+@app.get("/")
+def home():
+    return {"message": "BookMyShow API Running"}
